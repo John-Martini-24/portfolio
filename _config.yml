@@ -7,12 +7,11 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+title                    : John Martini
+name                     : John Martini
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
-
+description : "Mechanical engineering student at Cornell."
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
