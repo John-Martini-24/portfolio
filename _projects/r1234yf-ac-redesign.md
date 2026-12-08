@@ -16,7 +16,7 @@ Convert an automobile air-conditioning system from R-134a to R-1234yf while keep
 - **1→2, compressor:** raises the vapor to condenser pressure.
 - **2→3, condenser:** rejects heat at constant pressure, leaving saturated liquid.
 - **3→4, expansion valve:** drops pressure at constant enthalpy.
-- **4→1, evaporator:** boils the refrigerant, absorbing cabin heat.
+- **4→1, evaporator:** boils the refrigerant, absorbing heat.
 
 ## Pressures
 
