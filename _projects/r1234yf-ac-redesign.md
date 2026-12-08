@@ -1,6 +1,8 @@
 ---
+layout: project
 title: "Automobile A/C Redesign: R-134a to R-1234yf"
 permalink: /r1234yf-ac-redesign/
+image: /assets/images/Refrigeration-cycle.png
 ---
 
 MAE 2210 portfolio project
@@ -18,33 +20,33 @@ Convert an automobile air-conditioning system from R-134a to R-1234yf while keep
 
 ## Pressures
 
-- P1 = P4 = Psat(5 °C) = 3.731 bar
-- P2 = P3 = Psat(50 °C) = 13.023 bar
+- P<sub>1</sub> = P<sub>4</sub> = P<sub>sat</sub>(5 °C) = 3.731 bar
+- P<sub>2</sub> = P<sub>3</sub> = P<sub>sat</sub>(50 °C) = 13.023 bar
 - Pressure ratio = 13.023 / 3.731 = 3.49
 
 ## State calculations
 
-- x4 = (269.85 − 206.51) / 160.01 = 0.396
-- s2s = s1 = 1.5987 < sg = 1.6092, so state 2s is inside the dome
-- x2s = (1.5987 − 1.2312) / 0.3780 = 0.9722
-- h2s = 269.85 + 0.9722 × 122.13 = 388.59 kJ/kg
-- h2 = 366.52 + (388.59 − 366.52) / 0.75 = 395.94 kJ/kg
-- T2 = 50 + 5 × (395.94 − 392.0) / (398.3 − 392.0) ≈ 53.1 °C (13 bar table)
+- x<sub>4</sub> = (269.85 − 206.51) / 160.01 = 0.396
+- s<sub>2s</sub> = s<sub>1</sub> = 1.5987 < s<sub>g</sub> = 1.6092, so state 2s is inside the dome
+- x<sub>2s</sub> = (1.5987 − 1.2312) / 0.3780 = 0.9722
+- h<sub>2s</sub> = 269.85 + 0.9722 × 122.13 = 388.59 kJ/kg
+- h<sub>2</sub> = 366.52 + (388.59 − 366.52) / 0.75 = 395.94 kJ/kg
+- T<sub>2</sub> = 50 + 5 × (395.94 − 392.0) / (398.3 − 392.0) ≈ 53.1 °C (13 bar table)
 
-| State | Description | P (bar) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
-|---|---|---|---|---|---|---|
-| 1 | Saturated vapor | 3.731 | 5 | 366.52 | 1.5987 | 0.048235 |
-| 2s | Mixture, x = 0.972 | 13.023 | 50 | 388.59 | 1.5987 | – |
-| 2 | Superheated | 13.023 | 53.1 | 395.94 | 1.621 | – |
-| 3 | Saturated liquid | 13.023 | 50 | 269.85 | 1.2312 | – |
-| 4 | Mixture, x = 0.396 | 3.731 | 5 | 269.85 | – | – |
+| State | Description       | P (bar) | T (°C) | h (kJ/kg) | s (kJ/kg·K) | v (m³/kg) |
+|-------|-------------------|---------|--------|-----------|-------------|-----------|
+| 1     | Saturated vapor   | 3.731   | 5      | 366.52    | 1.5987      | 0.048235  |
+| 2s    | Mixture x=0.972   | 13.023  | 50     | 388.59    | 1.5987      | -         |
+| 2     | Superheated       | 13.023  | 53.1   | 395.94    | 1.621       | -         |
+| 3     | Saturated liquid  | 13.023  | 50     | 269.85    | 1.2312      | -         |
+| 4     | Mixture x=0.3959  | 3.731   | 5      | 269.85    | -           | -         |
 
 ## Performance
 
-- qe = h1 − h4 = 96.67 kJ/kg
+- q<sub>e</sub> = h<sub>1</sub> − h<sub>4</sub> = 96.67 kJ/kg
 - Mass flow = 6.50 / 96.67 = 0.06724 kg/s
 - Compressor power = 0.06724 × (395.94 − 366.52) = 1.978 kW
-- COP = 6.50 / 1.978 = 3.29
+- COP<sub>R</sub> = 6.50 / 1.978 = 3.29
 - Condenser heat rejection = 6.50 + 1.978 = 8.48 kW
 - Inlet volume flow = 0.06724 × 0.048235 = 0.003243 m³/s = 11.68 m³/h
 
