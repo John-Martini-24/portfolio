@@ -68,8 +68,4 @@ Discharge enthalpies are 286.22 (R-134a) and 395.94 kJ/kg (R-1234yf). The tables
 
 ## Engineering discussion
 
-At equal speed and volumetric efficiency, the compressor needs about 14.6% more displacement. R-1234yf has a smaller refrigeration effect, so about 34% more mass must circulate. Its denser suction vapor only partly offsets this. The expansion valve must pass the larger flow with a slightly smaller pressure drop (9.29 vs. 9.56 bar), so it needs resizing or retuning. Compressor power rises, COP falls, and the condenser should be checked for the slightly higher heat load.
-
-## Note on the baseline
-
-The R-134a values are those supplied with the assignment. The evaporator-side values appear to correspond to 6 °C rather than 5 °C, which would affect the comparison.
+At equal speed and volumetric efficiency, the compressor needs about 14.6% more displacement. R-1234yf has a smaller refrigeration effect, so about 34% more mass must circulate. The expansion valve must pass the larger flow with a slightly smaller pressure drop (9.29 vs. 9.56 bar), so it needs resizing or retuning. Compressor power rises, COP falls, and the condenser should be checked for the slightly higher heat load.
