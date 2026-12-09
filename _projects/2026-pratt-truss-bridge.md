@@ -124,7 +124,7 @@ $$\sigma_i=\frac{F_i}{A_i},\qquad FS_i=\frac{\sigma_{Y,i}}{|\sigma_i|}$$
 | GH | 2.352 | 1.360 | 253.71 | 0.0245 |
 | FH | -11.655 | -6.737 | 51.21 | -0.0674 |
 
-## Vertical deflection by virtual work
+## Vertical deflection
 
 ![Original unit-load global FBD at G]({{ "/assets/images/virtual-fbd.png" | relative_url }})
 
