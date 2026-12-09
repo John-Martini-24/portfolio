@@ -155,10 +155,10 @@ $$\Delta L_i=\frac{F_iL_i}{E_iA_i},\qquad \delta_G=\sum_{i=1}^{21}n_i\Delta L_i.
 
 For example, member AB contributes $-F_{AB}L_d^2/(2hE_{AB}A_{AB})$. Signed contributions must be retained. This analysis is repreated at C, E, G, I and K to check the maximum lower-joint displacement.
 
-![Original virtual-work derivation and coefficients]({{ "/assets/images/bridge/notes-3.png" | relative_url }})
+![Original virtual-work derivation and coefficients]({{ "/assets/images/notes-3.png" | relative_url }})
 
 *derivation and coefficients*
-![Original axial deformation, virtual-work summation and section sizing notes]({{ "/assets/images/bridge/notes-4.png" | relative_url }})
+![Original axial deformation, virtual-work summation and section sizing notes]({{ "/assets/images/notes-4.png" | relative_url }})
 
 ## Structural mass and design evaluation
 
