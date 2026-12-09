@@ -1,10 +1,10 @@
 ---
 layout: project
 title: "Lightweight Pedestrian Pratt Truss Bridge"
-description: "Structural design, member-force analysis, and virtual-work deflection of a 12 m pedestrian bridge."
-technologies: [Statics, Mechanics of Solids, Excel, Structural Design]
+description: "Structural design, member-force analysis, and deflection of a pedestrian bridge."
+technologies: [Statics and Mechanics of Solids]
 image: assets/images/pratt_truss_example.jpeg
-imagealt: Real life Pratt truss 
+imagealt: Real life Pratt truss
 featured: false
 ---
 
@@ -131,7 +131,7 @@ $$\sigma_i=\frac{F_i}{A_i},\qquad FS_i=\frac{\sigma_{Y,i}}{|\sigma_i|}$$
 *unit-load global FBD at G*
 ![Original virtual-system joint FBDs]({{ "/assets/images/virtual-joints.png" | relative_url }})
 
-*virtual-system joint FBDs*
+*unit load joint FBDs*
 
 Remove the actual loads and apply a downward unit load at G. The virtual reactions are each $1/2$ and the horizontal reaction is zero. Using the same method of joints yields the dimensionless coefficients below.
 
@@ -158,7 +158,7 @@ For example, member AB contributes $-F_{AB}L_d^2/(2hE_{AB}A_{AB})$. Signed contr
 ![Original virtual-work derivation and coefficients]({{ "/assets/images/notes-3.png" | relative_url }})
 
 *derivation and coefficients*
-![Original axial deformation, virtual-work summation and section sizing notes]({{ "/assets/images/notes-4.png" | relative_url }})
+![Original axial deformation, virtual-work summation and section sizing notes]({{ "/assets/images/notes-4-resized.png" | relative_url }})
 
 ## Structural mass and design evaluation
 
