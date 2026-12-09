@@ -1,6 +1,6 @@
 ---
 layout: project
-title: "Lightweight Pedestrian Pratt Truss Bridge"
+title: "ENGRD 2020 Pratt Truss Bridge"
 description: "Structural design, member-force analysis, and deflection of a pedestrian bridge."
 technologies: [Statics and Mechanics of Solids]
 image: assets/images/pratt_truss_example.jpeg
