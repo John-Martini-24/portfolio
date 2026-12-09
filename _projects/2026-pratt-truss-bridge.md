@@ -3,8 +3,8 @@ layout: project
 title: "Lightweight Pedestrian Pratt Truss Bridge"
 description: "Structural design, member-force analysis, and virtual-work deflection of a 12 m pedestrian bridge."
 technologies: [Statics, Mechanics of Solids, Excel, Structural Design]
-image: /assets/images/geometry.png
-imagealt: Hand-drawn six-panel Pratt truss with pin and roller supports
+image: assets/images/pratt_truss_example.jpeg
+imagealt: Real life Pratt truss 
 featured: false
 ---
 
